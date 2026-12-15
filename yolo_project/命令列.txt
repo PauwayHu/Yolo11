@@ -1,0 +1,21 @@
+# 1. 建立虛擬環境
+python -m venv venv
+
+# 2. 啟動虛擬環境 (Windows)
+venv\Scripts\activate
+# (若為 Mac/Linux 請改用: source venv/bin/activate)
+
+# 3. 安裝 Ultralytics (YOLO) 與 OpenCV
+pip install ultralytics opencv-python
+
+pip install ultralytics opencv-python
+
+#安裝高速螢幕擷取套件 (mss)
+pip install mss numpy
+
+檢查目前是否用到 GPU（CUDA）
+python -c "import torch; print('CUDA可用:', torch.cuda.is_available()); print('顯卡:', torch.cuda.get_device_name(0) if torch.cuda.is_available() else '無')"
+
+改裝 GPU（CUDA）版 PyTorch
+pip uninstall torch torchvision torchaudio -y
+pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
