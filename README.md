@@ -22,7 +22,7 @@ yolo_project/
 │   └── detector.py        # 核心模組：YOLO 模型載入與推論邏輯
 ├── config.py              # 設定中心：切換輸入來源、模型路徑、門檻參數
 └── main.py                # 主程式入口：串接影像串流、辨識與 FPS 顯示
-README.md              # 專案說明與終端機操作指南
+README.md                  # 專案說明與終端機操作指南
 ```
 
 ---
